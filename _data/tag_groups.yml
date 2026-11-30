@@ -32,6 +32,7 @@ areas:
   - person
   - social-engineering
   - virtualization
+  - programming
 
 vulnerabilities:
   - weak-credentials
@@ -150,6 +151,7 @@ services:
   - containers
   - sftp
   - zabbix
+  - nextjs
 
 techniques:
   - reconnaissance
