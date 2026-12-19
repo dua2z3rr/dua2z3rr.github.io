@@ -4,8 +4,8 @@ description: Walkthrough for the baby todo or not todo challenge from Hack The B
 author: dua2z3rr
 date: 2026-12-18 1:00:00
 categories:
-  - HackTheBox
   - Challenges
+  - HackTheBox
 tags:
   - web
 ---
