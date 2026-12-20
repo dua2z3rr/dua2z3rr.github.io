@@ -152,6 +152,8 @@ services:
   - sftp
   - zabbix
   - nextjs
+  - api
+  - jupyter-notebook
 
 techniques:
   - reconnaissance

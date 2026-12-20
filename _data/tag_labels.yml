@@ -150,6 +150,8 @@ containers: "Containers"
 sftp: "SFTP"
 zabbix: "Zabbix"
 nextjs: "NextJS"
+api: "API"
+jupyter-notebook: "Jupyter Notebook"
 
 # Techniques
 binary-analysis: "Binary Analysis"
